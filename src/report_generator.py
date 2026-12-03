@@ -178,8 +178,8 @@ python -m compileall src scripts
 
 若缺少数据，请将以下文件放入 `data/raw/`：
 
-- `10年国债期货_5min_3年.xlsx`
-- `30年国债期货_5min_2年.xlsx`
+- `T_5min.csv.gz`
+- `TL_5min.csv.gz`
 
 ### 9. 运行命令
 
@@ -266,8 +266,8 @@ python -m compileall src scripts
 
 If data is missing, place these files under `data/raw/`:
 
-- `10年国债期货_5min_3年.xlsx`
-- `30年国债期货_5min_2年.xlsx`
+- `T_5min.csv.gz`
+- `TL_5min.csv.gz`
 
 ### 9. Example Commands
 

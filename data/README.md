@@ -1,8 +1,10 @@
-# Data Directory
+# Futures market data
 
-Place the raw 5-minute CGB futures Excel files under `data/raw/`:
+The two files under `data/raw/` contain observed five-minute Tushare bars through 2026-12-02 (Asia/Shanghai).
 
-- `10年国债期货_5min_3年.xlsx`
-- `30年国债期货_5min_2年.xlsx`
+| File | First session | Product |
+| --- | --- | --- |
+| `T_5min.csv.gz` | 2022-12-16 | CFFEX 10-year government bond futures |
+| `TL_5min.csv.gz` | 2023-12-13 | CFFEX 30-year government bond futures |
 
-The pipeline searches `data/raw/` first and then falls back to the repository root for local convenience.
+For each session, Tushare `fut_mapping` (`T.CFX`, `TL0.CFX`) supplies the main contract and `ft_mins` supplies that contract's unadjusted five-minute bars. The `source_contract` column identifies the contract carried on each row. Dates are checked against the CFFEX trading calendar. Same-day main-contract selection is retrospective, and prices can jump at rolls. These files replace the former Excel inputs. Previously published research results retain their original data vintage.

@@ -88,6 +88,12 @@ def _load_sheet(path: Path, sheet_name: str) -> pd.DataFrame:
 
 
 def load_price_data(path: Path) -> pd.DataFrame:
+    if path.name.endswith(".csv.gz"):
+        columns = ["datetime", "open", "high", "low", "close", "volume", "open_interest"]
+        bars = pd.read_csv(path, usecols=columns, parse_dates=["datetime"]).set_index("datetime")
+        if bars.empty or not bars.index.is_unique or not bars.index.is_monotonic_increasing:
+            raise ValueError(f"Empty, duplicated or unordered futures bars: {path.name}")
+        return bars
     excel = pd.ExcelFile(path)
     errors = []
     for sheet_name in excel.sheet_names:

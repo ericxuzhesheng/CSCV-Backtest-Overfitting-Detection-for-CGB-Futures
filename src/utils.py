@@ -26,12 +26,12 @@ CONTRACTS: Dict[str, ContractConfig] = {
     "T": ContractConfig(
         code="T",
         display_name="10Y CGB Futures",
-        file_name="10年国债期货_5min_3年.xlsx",
+        file_name="T_5min.csv.gz",
     ),
     "TL": ContractConfig(
         code="TL",
         display_name="30Y CGB Futures",
-        file_name="30年国债期货_5min_2年.xlsx",
+        file_name="TL_5min.csv.gz",
     ),
 }
 

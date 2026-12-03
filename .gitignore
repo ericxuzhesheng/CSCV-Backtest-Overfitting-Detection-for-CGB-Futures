@@ -10,8 +10,8 @@ __pycache__/
 *.xlsx
 data/raw/*
 !data/raw/.gitkeep
-!data/raw/10年国债期货_5min_3年.xlsx
-!data/raw/30年国债期货_5min_2年.xlsx
+!data/raw/T_5min.csv.gz
+!data/raw/TL_5min.csv.gz
 
 # Full strategy return matrices are reproducible and too large for normal GitHub.
 results/tables/strategy_returns_*.csv
